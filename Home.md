@@ -2,5 +2,5 @@
 
 ## Design requirements
 - ESAPI
-- Logging
+- [Design requirements](https://github.com/najamelan/PHP-ESAPI/wiki/Design-requirements:-logging)
 - Configuration
